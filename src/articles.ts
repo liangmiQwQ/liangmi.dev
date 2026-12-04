@@ -38,10 +38,10 @@ const articleFiles = import.meta.glob('/content/articles/**/*.md', {
   import: 'default',
   eager: true
 })
-const metadataFiles = import.meta.glob('/content/articles/**/metadata.json', {
+const metadataFiles = import.meta.glob<ArticleMetadata>('/content/articles/**/metadata.json', {
   eager: true,
   import: 'default'
-}) as Record<string, ArticleMetadata>
+})
 
 export function getPublishedArticlePaths(): ArticlePath[] {
   return Object.keys(articleFiles).flatMap(path => {
