@@ -12,7 +12,7 @@ catalog:
   sharp: ^0.35.6
 catalogs:
   cli:
-    dotenv: ^17.4.2
+    dotenv: ^18.0.10
     to-ico: ^1.1.5
     tsx: ^4.23.15
 
@@ -32,7 +32,7 @@ catalogs:
 
   website:
     '@iconify-json/ph': ^1.2.2
-    '@vueuse/core': ^14.4.0
+    '@vueuse/core': ^15.1.0
     motion-v: ^2.14.0
     unocss: ^66.14.0
 
