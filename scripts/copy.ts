@@ -1,4 +1,3 @@
-/* oxlint-disable node/no-sync -- Build scripts intentionally finish filesystem steps in order. */
 import { copyFileSync, existsSync, mkdirSync, readdirSync, statSync } from 'node:fs'
 import { extname, join } from 'node:path'
 import process from 'node:process'
